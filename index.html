@@ -3,163 +3,294 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rajeshwari S | MCA Student</title>
-<meta name="description" content="Portfolio of Rajeshwari S, MCA student interested in Web Development, Full Stack Development and Data Analytics.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>">
+<title>Rajeshwari S | MCA Student and Aspiring Software Developer</title>
+<meta name="description" content="Portfolio of Rajeshwari S, MCA student looking for internship opportunities.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235B2A9E'/><text x='50' y='67' font-size='52' font-weight='800' text-anchor='middle' fill='white' font-family='Arial'>RS</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Public+Sans:wght@400;500;600&family=Noto+Sans+Tamil:wght@800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1A1033; --muted:#5E5873; --line:#E4DEEE;
+  --bg:#FFFFFF; --soft:#F6F3FA;
+  --royal:#5B2A9E; --royal-dark:#3D1A78; --royal-tint:#EFE9F8;
+  --gold:#C9A24A; --night:#2B1259;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
+p{color:var(--muted)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 6vw}
+section{padding:88px 0}
+.alt{background:var(--soft)}
+h2{font-size:2rem;font-weight:800;letter-spacing:-.02em;margin-bottom:8px}
+h2::after{content:"";display:block;width:44px;height:3px;border-radius:2px;background:var(--gold);margin-top:10px}
+.contact h2::after{margin-left:auto;margin-right:auto}
+.intro{margin-bottom:36px;max-width:560px}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:800;font-size:1.15rem}
+.logo b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--royal);color:#fff;font-size:.85rem;margin-right:10px}
+.links{display:flex;align-items:center;gap:28px}
+.links a{font-size:.95rem;font-weight:500;color:var(--muted);transition:color .2s}
+.links a:hover,.links a.active{color:var(--royal)}
+.links a.btn,.links a.btn:hover{color:#fff}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font:inherit;font-weight:600;cursor:pointer}
+
+/* Buttons */
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;font-size:.95rem;background:var(--royal);color:#fff;border:1.5px solid var(--royal);transition:background .2s,color .2s}
+.btn:hover{background:var(--royal-dark);border-color:var(--royal-dark)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--royal);color:var(--royal);background:transparent}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* Hero */
+.hero{padding:110px 0 100px;background:var(--night);color:#fff;border-bottom:4px solid var(--gold)}
+.hero .wrap{max-width:860px}
+.tag{display:inline-block;background:rgba(201,162,74,.16);color:#E8CF8F;font-weight:600;font-size:.85rem;padding:6px 14px;border-radius:999px;margin-bottom:22px}
+h1{font-size:clamp(2.3rem,5.5vw,3.8rem);line-height:1.1;font-weight:800;letter-spacing:-.03em;margin-bottom:20px}
+h1 span{color:var(--gold)}
+.lead{font-size:1.12rem;max-width:600px;color:#D9D0EE}
+.hero .btn{background:var(--gold);border-color:var(--gold);color:#1A1033}
+.hero .btn:hover{background:#d8b45e;border-color:#d8b45e}
+.hero .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.hero .btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+/* About */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about p{margin-bottom:14px}
+
+/* Project */
+.project{background:#fff;border:1px solid var(--line);border-radius:18px;padding:36px}
+.project h3{font-size:1.5rem;letter-spacing:-.01em;margin-bottom:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:24px 0}
+.two h4{font-size:1rem;margin-bottom:6px;color:var(--royal-dark)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 24px}
+.chips span{font-size:.85rem;font-weight:500;padding:6px 14px;border-radius:999px;background:var(--royal-tint);color:var(--royal-dark)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:26px}
+.shots figure{margin:0}
+.shots img,.shots .ph{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:var(--soft)}
+.shots figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
+.ph{display:grid;place-items:center;color:var(--muted);font-size:.85rem}
+
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.skill{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.skill h3{font-size:1rem;margin-bottom:12px}
+.skill .chips{margin:0}
+
+/* Education and certs */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.tl{border-left:2px solid var(--line);padding-left:22px}
+.tl .it{position:relative;margin-bottom:26px}
+.tl .it::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--gold);border:3px solid var(--bg)}
+.alt .tl .it::before{border-color:var(--soft)}
+.tl small{color:var(--royal-dark);font-weight:700;font-size:.82rem}
+.tl h4{font-size:1.02rem;margin:2px 0 4px}
+.tl p{font-size:.93rem;margin:0}
+
+/* Contact */
+.contact{background:var(--night);color:#fff;text-align:center}
+.contact p{color:#D9D0EE;max-width:520px;margin:0 auto 28px}
+.contact .btn{background:var(--gold);border-color:var(--gold);color:#1A1033}
+.contact .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.contact .btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.contact .actions{justify-content:center;margin-top:0}
+footer{text-align:center;font-size:.88rem;color:var(--muted);padding:28px 6vw}
+
+@media (max-width:820px){
+  .burger{display:block}
+  .links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:8px 6vw 16px;border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  .links a{padding:10px 0;width:100%}
+  .links a.btn{margin-top:8px;text-align:center}
+  .about,.two,.cols{grid-template-columns:1fr;gap:32px}
+  section{padding:64px 0}
+  .project{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
 
-<aside class="side">
-  <a href="#home" class="brand">Rajeshwari S</a>
-  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">Menu</button>
-  <nav id="menu">
-    <a href="#home">Hello</a>
-    <a href="#projects">Project</a>
-    <a href="#skills">Skills</a>
-    <a href="#journey">Learning</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <div class="resume-box">
-    <a class="resume" href="Rajeshwari_S_Resume.pdf" target="_blank" rel="noopener">View resume</a>
-    <a class="resume alt" href="Rajeshwari_S_Resume.pdf" download>Download resume</a>
+<header class="nav">
+  <div class="wrap">
+    <a href="#home" class="logo"><b>RS</b>Rajeshwari S</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">Menu</button>
+    <nav class="links" id="menu">
+      <a href="#about">About</a>
+      <a href="#projects">Project</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a class="btn" href="#contact">Contact</a>
+    </nav>
   </div>
-</aside>
+</header>
 
 <main>
 
   <section id="home" class="hero">
-    <div class="hero-text">
-      <p class="hello">Vanakkam, I'm</p>
-      <h1 class="ta" lang="ta">ராஜேஸ்வரி</h1>
-      <p class="role">MCA student from Madurai. I build web apps with Python, Flask and MySQL.</p>
-      <p class="lead">
-        I like turning an everyday problem into a working application.
-        I'm looking for an internship where I can learn from a team and ship real features.
-      </p>
-      <div class="actions">
-        <a href="#projects" class="btn">See my project</a>
-        <a href="Rajeshwari_S_Resume.pdf" class="btn ghost" target="_blank" rel="noopener">View resume</a>
-        <a href="Rajeshwari_S_Resume.pdf" class="btn ghost" download>Download resume</a>
+    <div class="wrap">
+      <div>
+        <span class="tag">Open to any internship</span>
+        <h1>Hi, I'm Rajeshwari.<br>I build <span>web applications</span>.</h1>
+        <p class="lead">MCA student with a foundation in programming, databases and web technologies. I enjoy turning everyday problems into working applications and I'm looking for an internship where I can learn and contribute.</p>
+        <div class="actions">
+          <a href="#projects" class="btn">View project</a>
+          <a href="Rajeshwari_S_Resume.pdf" class="btn ghost" target="_blank" rel="noopener">View resume</a>
+          <a href="Rajeshwari_S_Resume.pdf" class="btn ghost" download>Download resume</a>
+        </div>
       </div>
     </div>
-    <svg class="kolam" viewBox="0 0 200 200" aria-hidden="true">
-      <g class="dots"></g>
-      <path d="M100 30 L170 100 L100 170 L30 100 Z M100 60 L140 100 L100 140 L60 100 Z" />
-    </svg>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p class="intro">A quick introduction.</p>
+      <div class="about">
+        <div>
+          <p>I'm pursuing my MCA at Madurai Kamaraj University and hold a B.Sc. in Information Technology from Fatima College, Madurai. I have a foundation in programming, database management and web development, and I enjoy working on practical projects.</p>
+        </div>
+        <div>
+          <p>I completed a five-day skill development programme on Cybersecurity and AI-powered Threat Detection, attended an AI workshop, and took part in EXPLORIA '25 by submitting a research abstract.</p>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section id="projects">
-    <h2>Project</h2>
-    <article class="project">
-      <h3>STR Restaurant Management System</h3>
-      <p class="sub">A web app where customers order food and the admin tracks sales.</p>
-
-      <div class="two">
-        <div>
-          <h4>For customers</h4>
-          <p>Register, log in, browse the food menu, add to cart, order online, track the order and reserve a table.</p>
+    <div class="wrap">
+      <h2>Project</h2>
+      <p class="intro">A full web application with separate customer and admin sides.</p>
+      <article class="project">
+        <h3>STR Restaurant Management System</h3>
+        <p>A web-based restaurant management system where customers order food and the admin monitors orders and sales.</p>
+        <div class="two">
+          <div>
+            <h4>Customer module</h4>
+            <p>Registration, login, food menu, cart, online ordering, order tracking and table reservation.</p>
+          </div>
+          <div>
+            <h4>Admin module</h4>
+            <p>View customer details, manage food orders and monitor weekly food sales reports.</p>
+          </div>
         </div>
-        <div>
-          <h4>For the admin</h4>
-          <p>View customer details, manage food orders and read weekly food sales reports.</p>
+        <div class="chips">
+          <span>Python</span><span>Flask</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQLite</span>
         </div>
-      </div>
-
-      <p class="built">Built with Python, Flask, HTML, CSS, JavaScript and SQLite.</p>
-
-      <div class="shots">
-        <figure><img src="images/home.png" alt="Restaurant home page screenshot"><figcaption>Home</figcaption></figure>
-        <figure><img src="images/menu.png" alt="Restaurant food menu screenshot"><figcaption>Food menu</figcaption></figure>
-        <figure><img src="images/order-details.png" alt="Order details screenshot"><figcaption>Order details</figcaption></figure>
-        <figure><img src="images/bill.png" alt="Restaurant bill screenshot"><figcaption>Bill</figcaption></figure>
-        <figure><img src="images/admin.png" alt="Admin sales report screenshot"><figcaption>Admin sales report</figcaption></figure>
-      </div>
-
-      <a class="btn" href="https://github.com/raji-senthil/STR-Restaurant-Management-System" target="_blank" rel="noopener">View code on GitHub</a>
-    </article>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <dl class="ledger">
-      <div><dt>Programming</dt><dd>Python, Java, PHP (basic)</dd></div>
-      <div><dt>Web</dt><dd>HTML, CSS, JavaScript</dd></div>
-      <div><dt>Databases</dt><dd>MySQL, SQLite, JDBC</dd></div>
-      <div><dt>Tools</dt><dd>VS Code, MySQL Workbench</dd></div>
-    </dl>
-  </section>
-
-  <section id="journey">
-    <h2>Learning</h2>
-
-    <h3 class="group">Education</h3>
-    <ul class="rows">
-      <li>
-        <span class="when">2025 to 2027</span>
-        <div>
-          <strong>Master of Computer Applications</strong>
-          <p>Madurai Kamaraj University. Pursuing. CGPA 8.36 up to the 2nd semester.</p>
+        <div class="shots">
+          <figure><img src="images/home.png" alt="Restaurant home page screenshot"><figcaption>Home</figcaption></figure>
+          <figure><img src="images/menu.png" alt="Restaurant food menu screenshot"><figcaption>Food menu</figcaption></figure>
+          <figure><img src="images/order-details.png" alt="Order details screenshot"><figcaption>Order details</figcaption></figure>
+          <figure><img src="images/bill.png" alt="Restaurant bill screenshot"><figcaption>Bill</figcaption></figure>
+          <figure><img src="images/admin.png" alt="Admin sales report screenshot"><figcaption>Admin sales report</figcaption></figure>
         </div>
-      </li>
-      <li>
-        <span class="when">2022 to 2025</span>
-        <div>
-          <strong>B.Sc. Information Technology</strong>
-          <p>Fatima College (Autonomous), Madurai. CGPA 8.0.</p>
-        </div>
-      </li>
-    </ul>
-
-    <h3 class="group">Certifications and activities</h3>
-    <ul class="rows">
-      <li>
-        <span class="when">Oct 2025</span>
-        <div>
-          <strong>Cybersecurity and AI Threat Detection in IoT</strong>
-          <p>Five-day skill development programme, Madurai Kamaraj University (RUSA 2.0).</p>
-        </div>
-      </li>
-      <li>
-        <span class="when">Sep 2025</span>
-        <div>
-          <strong>PenmAI 2025</strong>
-          <p>AI workshop for women organized by StartupTN and supported by Google for Developers.</p>
-        </div>
-      </li>
-      <li>
-        <span class="when">Feb 2025</span>
-        <div>
-          <strong>EXPLORIA '25</strong>
-          <p>Submitted a research abstract, "Digital Documentation of Traditional Art Forms Using Modern Technology", at an event organized by Fatima College.</p>
-        </div>
-      </li>
-      <li>
-        <span class="when">Aug 2024</span>
-        <div>
-          <strong>Introduction to HTML</strong>
-          <p>Online course on Sololearn.</p>
-        </div>
-      </li>
-    </ul>
-  </section>
-
-  <section id="contact" class="contact">
-    <h2>Let's talk</h2>
-    <p>I'm open to internships in Web Development, Full Stack Development and Data Analytics.</p>
-    <a class="mail" href="mailto:strrajeshwari@gmail.com">strrajeshwari@gmail.com</a>
-    <div class="actions">
-      <a class="btn ghost" href="https://www.linkedin.com/in/rajeshwari-s-7a97a6454" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn ghost" href="https://github.com/raji-senthil" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://github.com/raji-senthil/STR-Restaurant-Management-System" target="_blank" rel="noopener">View on GitHub</a>
+      </article>
     </div>
   </section>
 
-  <footer>© <span id="year"></span> Rajeshwari S. Built with HTML, CSS and JavaScript.</footer>
+  <section id="skills" class="alt">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <p class="intro">Languages and tools I work with.</p>
+      <div class="skills">
+        <div class="skill"><h3>Programming</h3><div class="chips"><span>Python</span><span>Java</span><span>PHP (Basic)</span></div></div>
+        <div class="skill"><h3>Web technologies</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        <div class="skill"><h3>Databases</h3><div class="chips"><span>MySQL</span><span>JDBC</span></div></div>
+        <div class="skill"><h3>Tools</h3><div class="chips"><span>VS Code</span><span>MySQL Workbench</span><span>GitHub</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2>Education</h2>
+      <p class="intro">My academic background.</p>
+      <div class="tl">
+        <div class="it">
+          <small>2025 to 2027</small>
+          <h4>Master of Computer Applications (MCA)</h4>
+          <p>Madurai Kamaraj University. Pursuing. CGPA 8.36 up to the 2nd semester.</p>
+        </div>
+        <div class="it">
+          <small>2022 to 2025</small>
+          <h4>B.Sc. Information Technology</h4>
+          <p>Fatima College (Autonomous), Madurai. CGPA 8.0.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications" class="alt">
+    <div class="wrap">
+      <h2>Certifications and activities</h2>
+      <p class="intro">Programmes, workshops and courses I've completed.</p>
+      <div class="cols">
+        <div class="tl">
+          <div class="it">
+            <small>Oct 2025</small>
+            <h4>Cybersecurity and AI Threat Detection in IoT</h4>
+            <p>Five-day skill development programme, Madurai Kamaraj University (RUSA 2.0).</p>
+          </div>
+          <div class="it">
+            <small>Sep 2025</small>
+            <h4>PenmAI 2025</h4>
+            <p>AI workshop for women organized by StartupTN and supported by Google for Developers.</p>
+          </div>
+        </div>
+        <div class="tl">
+          <div class="it">
+            <small>Feb 2025</small>
+            <h4>EXPLORIA '25</h4>
+            <p>Submitted a research abstract, "Digital Documentation of Traditional Art Forms Using Modern Technology", at an event organized by Fatima College.</p>
+          </div>
+          <div class="it">
+            <small>Aug 2024</small>
+            <h4>Introduction to HTML</h4>
+            <p>Online course on Sololearn.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's work together</h2>
+      <p>I'm open to any internship opportunity. If you think I'd be a good fit, feel free to reach out.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:strrajeshwari@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/rajeshwari-s-7a97a6454" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/raji-senthil" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
-<script src="script.js"></script>
+<footer>© <span id="year"></span> Rajeshwari S. Built with HTML, CSS and JavaScript.</footer>
+
+<script>
+const burger=document.getElementById("burger"),menu=document.getElementById("menu");
+burger.addEventListener("click",()=>{const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
+menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{menu.classList.remove("open");burger.setAttribute("aria-expanded","false")}));
+
+// Highlight current section in nav
+const links=[...menu.querySelectorAll("a:not(.btn)")];
+const spy=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id))}})},{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("main section").forEach(s=>spy.observe(s));
+
+// Placeholder if a screenshot is missing
+document.querySelectorAll(".shots img").forEach(img=>img.addEventListener("error",()=>{const b=document.createElement("div");b.className="ph";b.textContent="Screenshot coming soon";img.replaceWith(b)}));
+
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
