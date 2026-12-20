@@ -3,344 +3,163 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
 <title>Rajeshwari S | MCA Student</title>
-
 <meta name="description" content="Portfolio of Rajeshwari S, MCA student interested in Web Development, Full Stack Development and Data Analytics.">
-
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
-
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Public+Sans:wght@400;500;600&family=Noto+Sans+Tamil:wght@800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header class="nav">
-  <a href="#home" class="logo">RS<span>.</span></a>
-
-  <button class="burger" id="burger" aria-label="Menu">☰</button>
-
+<aside class="side">
+  <a href="#home" class="brand">Rajeshwari S</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">Menu</button>
   <nav id="menu">
-    <a href="#about">About</a>
+    <a href="#home">Hello</a>
+    <a href="#projects">Project</a>
     <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#education">Education</a>
-    <a href="#contact" class="btn small">Contact</a>
+    <a href="#journey">Learning</a>
+    <a href="#contact">Contact</a>
   </nav>
-</header>
+  <div class="resume-box">
+    <a class="resume" href="Rajeshwari_S_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+    <a class="resume alt" href="Rajeshwari_S_Resume.pdf" download>Download resume</a>
+  </div>
+</aside>
 
 <main>
 
-  <!-- Home Section -->
   <section id="home" class="hero">
-
-    <div class="avatar">RS</div>
-
-    <p class="eyebrow">Hi, I'm Rajeshwari</p>
-
-    <h1>MCA Student | Aspiring Software Developer</h1>
-
-    <p class="lead">
-      Interested in Web Development, Full Stack Development and Data Analytics.
-      Familiar with Python, Java, MySQL and web technologies.
-      Currently seeking internship opportunities to gain practical experience.
-    </p>
-
-    <div class="actions">
-      <a href="#projects" class="btn">View Projects</a>
-
-      <a href="Rajeshwari_S_Resume.pdf" class="btn ghost" download>
-        Download Resume
-      </a>
-    </div>
-
-  </section>
-
-
-  <!-- About Section -->
-  <section id="about" class="reveal">
-
-    <h2>About</h2>
-
-    <p>
-      I am currently pursuing MCA at Madurai Kamaraj University
-      and hold a B.Sc. in Information Technology from Fatima College,
-      Madurai. I have a foundation in programming, database management
-      and web development, and enjoy working on practical projects.
-    </p>
-
-    <p>
-      I have completed a five-day skill development programme on
-      Cybersecurity and AI-powered Threat Detection, attended an AI
-      workshop, and participated in EXPLORIA '25 by submitting
-      a research abstract.
-    </p>
-
-  </section>
-
-
-  <!-- Skills Section -->
-  <section id="skills" class="reveal">
-
-    <h2>Skills</h2>
-
-    <div class="grid skills">
-
-      <div class="card">
-        <h3>Programming</h3>
-        <div class="chips">
-          <span>Python</span>
-          <span>Java</span>
-          <span>PHP (Basic)</span>
-        </div>
-      </div>
-
-      <div class="card">
-        <h3>Web Technologies</h3>
-        <div class="chips">
-          <span>HTML</span>
-          <span>CSS</span>
-          <span>JavaScript</span>
-        </div>
-      </div>
-
-      <div class="card">
-        <h3>Frameworks</h3>
-        <div class="chips">
-          <span>Flask</span>
-        </div>
-      </div>
-
-      <div class="card">
-        <h3>Databases & Connectivity</h3>
-        <div class="chips">
-          <span>MySQL</span>
-          <span>SQLite</span>
-          <span>JDBC</span>
-        </div>
-      </div>
-
-      <div class="card">
-        <h3>Tools</h3>
-        <div class="chips">
-          <span>VS Code</span>
-          <span>MySQL Workbench</span>
-        </div>
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- Projects Section -->
-  <section id="projects" class="reveal">
-
-    <h2>Projects</h2>
-
-    <article class="card project">
-
-      <h3>STR Restaurant Management System</h3>
-
-      <p>
-        A web-based restaurant management system with customer
-        and admin modules.
+    <div class="hero-text">
+      <p class="hello">Vanakkam, I'm</p>
+      <h1 class="ta" lang="ta">ராஜேஸ்வரி</h1>
+      <p class="role">MCA student from Madurai. I build web apps with Python, Flask and MySQL.</p>
+      <p class="lead">
+        I like turning an everyday problem into a working application.
+        I'm looking for an internship where I can learn from a team and ship real features.
       </p>
-
-      <ul>
-        <li>
-          Developed customer features including registration,
-          login, food menu, cart, online ordering, order tracking
-          and table reservation.
-        </li>
-
-        <li>
-          Implemented an admin module to view customer details,
-          manage food orders and monitor weekly food sales reports.
-        </li>
-      </ul>
-
-      <div class="chips">
-        <span>Python</span>
-        <span>Flask</span>
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>SQLite</span>
+      <div class="actions">
+        <a href="#projects" class="btn">See my project</a>
+        <a href="Rajeshwari_S_Resume.pdf" class="btn ghost" target="_blank" rel="noopener">View resume</a>
+        <a href="Rajeshwari_S_Resume.pdf" class="btn ghost" download>Download resume</a>
       </div>
+    </div>
+    <svg class="kolam" viewBox="0 0 200 200" aria-hidden="true">
+      <g class="dots"></g>
+      <path d="M100 30 L170 100 L100 170 L30 100 Z M100 60 L140 100 L100 140 L60 100 Z" />
+    </svg>
+  </section>
+
+  <section id="projects">
+    <h2>Project</h2>
+    <article class="project">
+      <h3>STR Restaurant Management System</h3>
+      <p class="sub">A web app where customers order food and the admin tracks sales.</p>
+
+      <div class="two">
+        <div>
+          <h4>For customers</h4>
+          <p>Register, log in, browse the food menu, add to cart, order online, track the order and reserve a table.</p>
+        </div>
+        <div>
+          <h4>For the admin</h4>
+          <p>View customer details, manage food orders and read weekly food sales reports.</p>
+        </div>
+      </div>
+
+      <p class="built">Built with Python, Flask, HTML, CSS, JavaScript and SQLite.</p>
 
       <div class="shots">
-
-        <figure>
-          <img src="images/home.png" alt="Restaurant home page screenshot">
-          <figcaption>Home</figcaption>
-        </figure>
-
-        <figure>
-          <img src="images/menu.png" alt="Restaurant food menu screenshot">
-          <figcaption>Food Menu</figcaption>
-        </figure>
-
-        <figure>
-          <img src="images/order-details.png" alt="Order details screenshot">
-          <figcaption>Order Details</figcaption>
-        </figure>
-
-        <figure>
-          <img src="images/bill.png" alt="Restaurant bill screenshot">
-          <figcaption>Bill</figcaption>
-        </figure>
-
-        <figure>
-          <img src="images/admin.png" alt="Admin sales report screenshot">
-          <figcaption>Admin Sales Report</figcaption>
-        </figure>
-
+        <figure><img src="images/home.png" alt="Restaurant home page screenshot"><figcaption>Home</figcaption></figure>
+        <figure><img src="images/menu.png" alt="Restaurant food menu screenshot"><figcaption>Food menu</figcaption></figure>
+        <figure><img src="images/order-details.png" alt="Order details screenshot"><figcaption>Order details</figcaption></figure>
+        <figure><img src="images/bill.png" alt="Restaurant bill screenshot"><figcaption>Bill</figcaption></figure>
+        <figure><img src="images/admin.png" alt="Admin sales report screenshot"><figcaption>Admin sales report</figcaption></figure>
       </div>
 
-      <a
-        class="btn small"
-        href="https://github.com/raji-senthil/STR-Restaurant-Management-System"
-        target="_blank"
-        rel="noopener"
-      >
-        View on GitHub →
-      </a>
-
+      <a class="btn" href="https://github.com/raji-senthil/STR-Restaurant-Management-System" target="_blank" rel="noopener">View code on GitHub</a>
     </article>
-
   </section>
 
-
-  <!-- Certifications Section -->
-  <section id="certifications" class="reveal">
-
-    <h2>Certifications & Activities</h2>
-
-    <div class="grid certs">
-
-      <div class="card">
-        <h3>Cybersecurity & AI Threat Detection in IoT</h3>
-        <p>
-          Five-day skill development programme,
-          Madurai Kamaraj University (RUSA 2.0).
-        </p>
-        <small>Oct 2025</small>
-      </div>
-
-      <div class="card">
-        <h3>PenmAI 2025</h3>
-        <p>
-          Participated in an AI workshop for women organized by
-          StartupTN and supported by Google for Developers.
-        </p>
-        <small>Sep 2025</small>
-      </div>
-
-      <div class="card">
-        <h3>EXPLORIA '25</h3>
-        <p>
-          Participated in EXPLORIA '25, organized by Fatima College,
-          by submitting a research abstract titled
-          "Digital Documentation of Traditional Art Forms Using Modern Technology."
-        </p>
-        <small>Feb 2025</small>
-      </div>
-
-      <div class="card">
-        <h3>Introduction to HTML</h3>
-        <p>Online course, Sololearn.</p>
-        <small>Aug 2024</small>
-      </div>
-
-    </div>
-
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="ledger">
+      <div><dt>Programming</dt><dd>Python, Java, PHP (basic)</dd></div>
+      <div><dt>Web</dt><dd>HTML, CSS, JavaScript</dd></div>
+      <div><dt>Databases</dt><dd>MySQL, SQLite, JDBC</dd></div>
+      <div><dt>Tools</dt><dd>VS Code, MySQL Workbench</dd></div>
+    </dl>
   </section>
 
+  <section id="journey">
+    <h2>Learning</h2>
 
-  <!-- Education Section -->
-  <section id="education" class="reveal">
+    <h3 class="group">Education</h3>
+    <ul class="rows">
+      <li>
+        <span class="when">2025 to 2027</span>
+        <div>
+          <strong>Master of Computer Applications</strong>
+          <p>Madurai Kamaraj University. Pursuing. CGPA 8.36 up to the 2nd semester.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2022 to 2025</span>
+        <div>
+          <strong>B.Sc. Information Technology</strong>
+          <p>Fatima College (Autonomous), Madurai. CGPA 8.0.</p>
+        </div>
+      </li>
+    </ul>
 
-    <h2>Education</h2>
-
-    <div class="timeline">
-
-      <div class="item">
-        <small>2025 – 2027</small>
-        <h3>Master of Computer Applications (MCA)</h3>
-        <p>
-          Madurai Kamaraj University · Pursuing
-          · CGPA 8.36 (up to 2nd semester)
-        </p>
-      </div>
-
-      <div class="item">
-        <small>2022 – 2025</small>
-        <h3>B.Sc. Information Technology</h3>
-        <p>
-          Fatima College (Autonomous), Madurai · CGPA 8.0
-        </p>
-      </div>
-
-    </div>
-
+    <h3 class="group">Certifications and activities</h3>
+    <ul class="rows">
+      <li>
+        <span class="when">Oct 2025</span>
+        <div>
+          <strong>Cybersecurity and AI Threat Detection in IoT</strong>
+          <p>Five-day skill development programme, Madurai Kamaraj University (RUSA 2.0).</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">Sep 2025</span>
+        <div>
+          <strong>PenmAI 2025</strong>
+          <p>AI workshop for women organized by StartupTN and supported by Google for Developers.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">Feb 2025</span>
+        <div>
+          <strong>EXPLORIA '25</strong>
+          <p>Submitted a research abstract, "Digital Documentation of Traditional Art Forms Using Modern Technology", at an event organized by Fatima College.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">Aug 2024</span>
+        <div>
+          <strong>Introduction to HTML</strong>
+          <p>Online course on Sololearn.</p>
+        </div>
+      </li>
+    </ul>
   </section>
 
-
-  <!-- Contact Section -->
-  <section id="contact" class="reveal">
-
-    <h2>Let's Connect</h2>
-
-    <p>
-      I am open to internship opportunities in Web Development,
-      Full Stack Development and Data Analytics.
-      Feel free to reach out.
-    </p>
-
+  <section id="contact" class="contact">
+    <h2>Let's talk</h2>
+    <p>I'm open to internships in Web Development, Full Stack Development and Data Analytics.</p>
+    <a class="mail" href="mailto:strrajeshwari@gmail.com">strrajeshwari@gmail.com</a>
     <div class="actions">
-
-      <a class="btn" href="mailto:strrajeshwari@gmail.com">
-        Email Me
-      </a>
-
-      <a
-        class="btn ghost"
-        href="https://www.linkedin.com/in/rajeshwari-s-7a97a6454"
-        target="_blank"
-        rel="noopener"
-      >
-        LinkedIn
-      </a>
-
-      <a
-        class="btn ghost"
-        href="https://github.com/raji-senthil"
-        target="_blank"
-        rel="noopener"
-      >
-        GitHub
-      </a>
-
+      <a class="btn ghost" href="https://www.linkedin.com/in/rajeshwari-s-7a97a6454" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/raji-senthil" target="_blank" rel="noopener">GitHub</a>
     </div>
-
   </section>
 
+  <footer>© <span id="year"></span> Rajeshwari S. Built with HTML, CSS and JavaScript.</footer>
 </main>
 
-
-<footer>
-  © <span id="year"></span> Rajeshwari S.
-  Built with HTML, CSS and JavaScript.
-</footer>
-
 <script src="script.js"></script>
-
 </body>
 </html>
